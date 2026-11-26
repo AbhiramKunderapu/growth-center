@@ -1,0 +1,173 @@
+{
+  "data_2025": {
+    "visitors": 2050,
+    "visitors_registered": 1925,
+    "walk_ins": 125,
+    "identified": 3625,
+    "registered": 2800,
+    "confirmed": 2500,
+    "spend": 274000,
+    "budget": 300000,
+    "goal": 2200,
+    "reg_rate": 0.7724137931034483,
+    "confirm_rate": 0.8928571428571429,
+    "show_up": 0.77,
+    "impressions": 1029015,
+    "sessions": 24645,
+    "day1_share": 0.697560975609756,
+    "day2_share": 0.6560975609756098
+  },
+  "cpv_2025": {
+    "C01": 107.6923076923077,
+    "C02": 273.52941176470586,
+    "C03": 337.14285714285717,
+    "C04": 80.51948051948052,
+    "C05": 69.0909090909091,
+    "C06": 71.7948717948718,
+    "C07": 96.96969696969697
+  },
+  "spend_2025": {
+    "C01": 42000.0,
+    "C02": 93000.0,
+    "C03": 59000.0,
+    "C04": 31000.0,
+    "C05": 19000.0,
+    "C06": 14000.0,
+    "C07": 16000.0
+  },
+  "show_up_2025": {
+    "C01": 0.8125,
+    "C02": 0.5862068965517241,
+    "C03": 0.603448275862069,
+    "C04": 0.9166666666666666,
+    "C05": 0.859375,
+    "C06": 0.8666666666666667,
+    "C07": 0.8918918918918919
+  },
+  "opt_out_2025": {
+    "C01": 0.03,
+    "C02": 0.121875,
+    "C03": 0.08775510204081632,
+    "C04": 0.032,
+    "C05": 0.03414634146341464,
+    "C06": 0.03793103448275862,
+    "C07": 0.04
+  },
+  "assumptions": {
+    "budget_2026": 300000,
+    "paid_social_new": 40000,
+    "creators_new": 20000,
+    "marginal_eff_low": 0.6,
+    "marginal_eff_high": 0.8,
+    "showup_uplift_low": 0.05,
+    "showup_uplift_high": 0.1,
+    "walkin_low": 60,
+    "walkin_high": 150,
+    "venue_capacity_per_day": 2500,
+    "bengaluru_students": 700000,
+    "partner_colleges_2026": 40,
+    "students_per_partner_college": 1500
+  },
+  "reallocation": {
+    "freed_from_cuts": 92000.0,
+    "unspent_2025_budget": 26000,
+    "available": 118000.0,
+    "visitors_lost_from_cuts": 309.44140696191,
+    "idea_spend": 108000,
+    "reserve": 10000.0
+  },
+  "ideas": [
+    {
+      "id": 1,
+      "name": "Show-up engine (WhatsApp/SMS reminders T-7/T-2/T-0, calendar QR pass, 'first 500 get merch')",
+      "spend": 15000,
+      "kind": "showup",
+      "low": 125.00000000000026,
+      "high": 250.00000000000009,
+      "basis": "show-up 77.0% -> +5 / +10 pts on 1925 registered visitors",
+      "cost_per_incremental_low": 119.99999999999976,
+      "confidence": 0.6,
+      "score": 7.500000000000006
+    },
+    {
+      "id": 2,
+      "name": "Double-sided referral loop (bring 3 friends -> fast-lane entry + merch)",
+      "spend": 26000,
+      "kind": "channel",
+      "base": "C05",
+      "low": 225.78947368421052,
+      "high": 301.0526315789474,
+      "basis": "C05 2025 CPV Rs 69 / marginal efficiency 60-80%",
+      "cost_per_incremental_low": 115.15151515151516,
+      "confidence": 0.7,
+      "score": 7.092105263157895
+    },
+    {
+      "id": 3,
+      "name": "College squad passes (club leads RSVP groups of 5+)",
+      "spend": 39000,
+      "kind": "channel",
+      "base": "C04",
+      "low": 290.6129032258064,
+      "high": 387.48387096774195,
+      "basis": "C04 2025 CPV Rs 81 / marginal efficiency 60-80%",
+      "cost_per_incremental_low": 134.19913419913422,
+      "confidence": 0.7,
+      "score": 6.085483870967741
+    },
+    {
+      "id": 5,
+      "name": "Day-of walk-in activation (booths at 10 nearby colleges + metro QR)",
+      "spend": 10000,
+      "kind": "walkin",
+      "low": 60,
+      "high": 150,
+      "basis": "2025 had 125 walk-ins with zero targeted spend",
+      "cost_per_incremental_low": 166.66666666666666,
+      "confidence": 0.5,
+      "score": 5.25
+    },
+    {
+      "id": 4,
+      "name": "Ambassador 2.0 (paid per VERIFIED attendee, tiered leaderboard)",
+      "spend": 18000,
+      "kind": "channel",
+      "base": "C01",
+      "low": 100.28571428571428,
+      "high": 133.71428571428572,
+      "basis": "C01 2025 CPV Rs 108 / marginal efficiency 60-80%",
+      "cost_per_incremental_low": 179.4871794871795,
+      "confidence": 0.6,
+      "score": 3.9000000000000004
+    }
+  ],
+  "targets": {
+    "base": 2542.2466842338217,
+    "stretch": 2962.8093812990655,
+    "base_cpv": 118.00585751984707,
+    "stretch_cpv": 101.25524844546793,
+    "vs_2025_base_pct": 0.2401203337725959,
+    "vs_2025_stretch_pct": 0.4452728689263734,
+    "vs_2025_goal_base_pct": 0.15556667465173724
+  },
+  "capacity": {
+    "day1_base": 1773.372077294812,
+    "day1_stretch": 2066.740202564714,
+    "max_uniques_with_2025_day_mix": 3583.916083916084
+  },
+  "reverse_funnel_base": {
+    "registered_visitors": 2357.2466842338217,
+    "walk_ins": 185,
+    "confirmed": 2874.6910783339285,
+    "registered": 3219.6540077339996,
+    "identified": 4168.302063584196,
+    "landing_sessions": 28338.704650215863,
+    "impressions": 1183240.0959887148,
+    "show_up_assumed": 0.8200000000000001
+  },
+  "audience": {
+    "bengaluru_students": 700000,
+    "partner_college_reach": 60000,
+    "referral_network": 14000
+  }
+}

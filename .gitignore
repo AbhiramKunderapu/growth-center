@@ -1,0 +1,7 @@
+.venv/
+.env
+data/growth.db
+data/growth.db-journal
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
