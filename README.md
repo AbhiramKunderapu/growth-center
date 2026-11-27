@@ -158,7 +158,8 @@ the as-of date or editing tasks never re-downloads the dataset. The copilot's SQ
 time-limited transaction.
 
 ### How the AI copilot works (no training, no hardcoded answers)
-Gemini receives a system prompt with grounding rules and **12 functions** that query the live SQLite database:
+Gemini receives a system prompt with grounding rules and **12 functions** that query the live database (Supabase
+Postgres in the deployed app, SQLite when run locally):
 `get_overview`, `get_campaign_metrics`, `get_funnel`, `get_trend`, `get_recommendations`, `simulate_reallocation`,
 `run_sql` (read-only SELECT), `calculate` (exact arithmetic), `get_schema_and_definitions` (incl. **known data gaps**),
 `list_tasks`, `propose_task`, `propose_campaign_change`. Every number in an answer comes from a tool call made in that
@@ -217,6 +218,10 @@ typically uses 2–4 requests. `GEMINI_MODEL` in `.env` forces a model.
 - Browser checks: a ₹10,000 test spend entry updated spend and cost per visitor on every page; an AI task proposal was
   approved and appeared on the task board and in the change log; metrics replayed correctly across as-of dates
   (pre-event, event days, post-event).
+- Live app (Streamlit Cloud + Supabase): every page renders; the as-of date switches targets and projections; the
+  copilot answered "worst campaign" correctly (Creator Partners, ₹337 per visitor, 2.37× blended, owner Nisha Rao),
+  and the approved task was stored in Supabase with a change-log entry.
+- Database layer: results were compared byte-for-byte across 5 as-of dates on SQLite and Postgres (identical).
 
 ## 9. Known limitations
 - If the app was redeployed or restarted while a browser tab was open, Streamlit can show
